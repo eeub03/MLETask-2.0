@@ -1,0 +1,12 @@
+# Questions
+- What is the main objective or success metric for this task?  
+- Are you looking for me to demonstrate OOP principals or would functional programming be good to for today?
+- Are there any constraints I should be aware of?
+- Should I optimize for production-level code, prototype/MVP or a mix?
+- Should I assume access to labeled data, or will part of the task involve data labeling/feature engineering?
+- Are we focusing more on model development, data preprocessing, or system design ?
+- Is the goal to build a single model, or should I consider evaluation, experimentation, and iteration structure as well?
+- Do you expect me to incorporate testing (e.g., unit tests, data validation tests) as part of the solution today?
+- Does this task mirror what an ML Engineer would work on in their day to day?
+- Should I consider factors like model deployability and maintainability as part of the solution, or is that out of scope for today?
+- Do you follow Test Driven Development at Faculty?
